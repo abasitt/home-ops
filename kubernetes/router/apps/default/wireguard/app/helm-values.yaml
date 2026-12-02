@@ -28,7 +28,7 @@ controllers:
       wg-app:
         image: &image
           repository: ghcr.io/abasitt/wireguard
-          tag: latest@sha256:2a7eb17e4eff0e9778c12157ccbea4214705ab2de6b1d0a05dbba4a3a52dfcd4
+          tag: latest@sha256:3cfe10efb0f7e590261cc3a228b4d61fea7e9ff33d94c85e623134c5872e660a
           pullPolicy: IfNotPresent
         command:
         - /bin/bash
