@@ -40,7 +40,7 @@ spec:
           update-servers:
             image: &gluetun-image
               repository: ghcr.io/qdm12/gluetun
-              tag: v3.41.3
+              tag: v3.41.4
             command: ["/gluetun-entrypoint"]
             args: ["update", "-enduser", "-providers", "nordvpn"]
         containers:
