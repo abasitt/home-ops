@@ -29,7 +29,7 @@ spec:
           app:
             image:
               repository: lscr.io/linuxserver/babybuddy
-              tag: 2.11.0@sha256:89f3703442eb2767ef5486e2b7a00c9ef7c1ee90ec7626030cacdb0ef647ff36
+              tag: 2.11.0@sha256:0797c5d21e353813c3dbfad0c26ac9ceac38684b5c4e35e732205fb20b7f3418
               pullPolicy: IfNotPresent
             env:
               TZ: ${TIMEZONE}
