@@ -205,7 +205,7 @@ controllers:
       ufw-daemon:
         image: &image
           repository: ghcr.io/abasitt/ufw
-          tag: latest@sha256:aa370254521ece62e8f52b26f6352e886ca060811c1ac1eac18c7cc2d8c309c2
+          tag: latest@sha256:4a7848796cd202615340e4f10f4b5e7322eb2a40b29524bf8b02ce5be6db1457
           pullPolicy: IfNotPresent
         command:
         - /bin/bash
